@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>Software Development Life Cycle (SDLC) Guide</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:1200px;margin:auto;padding:24px;line-height:1.6;background:#f7f7f7}
+h1,h2{color:#234}
+table{border-collapse:collapse;width:100%;background:white;margin:16px 0}
+th,td{border:1px solid #bbb;padding:10px;vertical-align:top}
+th{background:#e8eef8}
+code{background:#eee;padding:2px 4px}
+</style>
+</head>
+<body>
+<h1>Software Development Life Cycle (SDLC, 소프트웨어 개발 생명주기)</h1>
+<p>약어는 모두 풀네임으로 표기했습니다.</p>
+
+<h2>단계별 프로세스</h2>
+<table>
+<tr><th>단계</th><th>목적</th><th>주요 업무</th><th>대표 산출물</th></tr>
+<tr><td>Project Initiation (프로젝트 착수)</td><td>프로젝트 시작 및 범위 정의</td><td>목표, 이해관계자, 일정, 예산, Work Breakdown Structure(WBS) 수립</td><td>프로젝트 계획서, WBS</td></tr>
+<tr><td>Current State Analysis (AS-IS Analysis, 현행 시스템 분석)</td><td>기존 시스템 이해</td><td>업무, Database(DB), Application Programming Interface(API) 분석</td><td>현행 분석서</td></tr>
+<tr><td>Requirement Elicitation (요구사항 수집)</td><td>요구 파악</td><td>인터뷰, 회의, 질의응답</td><td>요구사항 목록</td></tr>
+<tr><td>Requirement Analysis (요구사항 분석)</td><td>요구사항 정제</td><td>기능/비기능 분류, 우선순위, 범위 조정</td><td>요구사항 분석서</td></tr>
+<tr><td>Software Requirements Specification (SRS, 요구사항 명세)</td><td>명세화</td><td>상세 요구사항 작성, 예외 정의</td><td>SRS 문서</td></tr>
+<tr><td>Business Process Model and Notation (BPMN) / Future State Design (TO-BE)</td><td>업무 흐름 설계</td><td>업무 프로세스 및 시나리오 정의</td><td>업무 흐름도</td></tr>
+<tr><td>Wireframe / User Interface (UI) 설계</td><td>화면 구조 설계</td><td>메뉴, 화면 흐름</td><td>와이어프레임</td></tr>
+<tr><td>Mockup & Prototype</td><td>디자인 및 기능 검증</td><td>목업, 프로토타입 제작</td><td>프로토타입</td></tr>
+<tr><td>User Interface(UI) / User Experience(UX) Design</td><td>최종 디자인</td><td>디자인 시스템, 반응형</td><td>디자인 시안</td></tr>
+<tr><td>Technical Architecture Design</td><td>시스템 구조 설계</td><td>Architecture, Security, Cache, Message Queue</td><td>아키텍처 설계서</td></tr>
+<tr><td>Technical Design</td><td>상세 설계</td><td>Entity Relationship Diagram(ERD), API, Database(DB), 권한, 연계</td><td>ERD, API 명세서</td></tr>
+<tr><td>Development Environment Setup</td><td>개발 준비</td><td>Git, Continuous Integration(CI), Continuous Deployment(CD), Docker</td><td>환경 구축 문서</td></tr>
+<tr><td>Implementation (개발)</td><td>기능 구현</td><td>Front-end, Back-end, Database, API 구현</td><td>소스코드</td></tr>
+<tr><td>Unit Test</td><td>단위 검증</td><td>테스트 코드 작성 및 실행</td><td>단위 테스트 결과</td></tr>
+<tr><td>Static Code Analysis</td><td>품질 확보</td><td>Lint, SonarQube 등</td><td>품질 보고서</td></tr>
+<tr><td>Code Review</td><td>교차 검증</td><td>설계/요구사항 준수 여부 확인</td><td>리뷰 결과</td></tr>
+<tr><td>Integration Test</td><td>연계 검증</td><td>시스템 간 연동 테스트</td><td>통합 테스트 결과</td></tr>
+<tr><td>Performance Test</td><td>성능 검증</td><td>Transactions Per Second(TPS), 응답속도</td><td>성능 보고서</td></tr>
+<tr><td>Security Assessment</td><td>보안 검증</td><td>취약점 진단</td><td>보안 점검 결과</td></tr>
+<tr><td>Quality Assurance (QA)</td><td>품질 보증</td><td>시스템 테스트, 회귀 테스트</td><td>QA 결과서</td></tr>
+<tr><td>User Acceptance Test (UAT)</td><td>사용자 승인</td><td>실사용자 검증</td><td>UAT 승인서</td></tr>
+<tr><td>Release Preparation & Deployment</td><td>운영 반영</td><td>배포, Rollback 계획</td><td>릴리즈 노트</td></tr>
+<tr><td>Operation & Maintenance</td><td>운영 및 유지보수</td><td>모니터링, 장애 대응, 변경관리</td><td>운영 매뉴얼</td></tr>
+</table>
+
+<h2>Glossary</h2>
+<ul>
+<li>SDLC - Software Development Life Cycle</li>
+<li>SRS - Software Requirements Specification</li>
+<li>API - Application Programming Interface</li>
+<li>DB - Database</li>
+<li>ERD - Entity Relationship Diagram</li>
+<li>UI - User Interface</li>
+<li>UX - User Experience</li>
+<li>QA - Quality Assurance</li>
+<li>UAT - User Acceptance Test</li>
+<li>CI - Continuous Integration</li>
+<li>CD - Continuous Deployment / Continuous Delivery</li>
+<li>WBS - Work Breakdown Structure</li>
+<li>BPMN - Business Process Model and Notation</li>
+<li>MVP - Minimum Viable Product</li>
+<li>ADR - Architecture Decision Record</li>
+<li>TPS - Transactions Per Second</li>
+</ul>
+</body></html>
